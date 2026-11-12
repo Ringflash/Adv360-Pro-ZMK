@@ -368,17 +368,17 @@
       bindings = <
   &kp GRAVE    &kp N1     &kp N2            &kp N3     &kp N4      &kp N5   &kp PSCRN                                                                                                                                                                 &td_keypad   &kp N6   &kp N7   &kp N8      &kp N9     &kp N0     &kp EQUAL
   &kp TAB      &kp Q      &kp W             &kp F      &kp P       &kp B    &ht_tog_sl L_FTOOLS L_FTOOLS                                                                                                                                              &td_layout   &kp J    &kp L    &kp U       &kp Y      &kp SEMI   &kp MINUS
-  &kp ESC      &kp A      &kp R             &kp S      &kp T       &kp G    &ht_dfn_mfst LG(LC(LA(LEFT))) LG(LC(LA(RIGHT)))                          &kp LCTRL             &kp LALT   &sk LALT      &sk RCTRL                                         &none        &kp M    &kp N    &kp E       &kp I      &kp O      &kp SQT
-  &kp LSHFT    &kp Z      &kp X             &kp C      &kp D       &kp V                                                                                                   &kp LGUI   &sk RGUI                                                                     &kp K    &kp H    &kp COMMA   &kp DOT    &kp FSLH   &kp RSHFT
+  &kp ESC      &kp A      &kp R             &kp S      &kp T       &kp G    &ht_dfn_mfst LG(LC(LA(LEFT))) LG(LC(LA(RIGHT)))                          &kp LCTRL             &kp LALT   &kp LALT      &kp RCTRL                                         &none        &kp M    &kp N    &kp E       &kp I      &kp O      &kp SQT
+  &kp LSHFT    &kp Z      &kp X             &kp C      &kp D       &kp V                                                                                                   &kp LGUI   &kp RGUI                                                                     &kp K    &kp H    &kp COMMA   &kp DOT    &kp FSLH   &kp RSHFT
   &sl L_APPS   &kp BSLH   &cw_caps CAPS 0   &kp LEFT   &kp RIGHT                                                              &ht_cl L_ARROWS BSPC   &ht_cl L_KEYPAD DEL   &td_hypr   &mo L_MEDIA   &ht_cl L_EDITOR ENTER   &ht_cl_tp L_MOUSE SPACE                         &kp UP   &kp DOWN    &kp LBKT   &kp RBKT   &ht_dfn_mfst LG(LC(L)) LG(LS(L))
 //    ┌─────────┬───┬──────────┬──────┬──────┬───┬──────────────┐                                                                                  ┌───────────────┬───┬────┬──────┬───┬───┬──────┐
 //    │    `    │ 1 │    2     │  3   │  4   │ 5 │     pscr     │                                                                                  │  tog Keypad   │ 6 │ 7  │  8   │ 9 │ 0 │  =   │
 //    ├─────────┼───┼──────────┼──────┼──────┼───┼──────────────┤                                                                                  ├───────────────┼───┼────┼──────┼───┼───┼──────┤
 //    │   tab   │ Q │    W     │  F   │  P   │ B │ tog sl Tools │                                                                                  │ to Qwerty/Mac │ J │ L  │  U   │ Y │ ; │  -   │
 //    ├─────────┼───┼──────────┼──────┼──────┼───┼──────────────┤             ┌────────────┬─────────────┬────────────┬──────────────┐             ├───────────────┼───┼────┼──────┼───┼───┼──────┤
-//    │   esc   │ A │    R     │  S   │  T   │ G │  < worksp >  │             │    lctl    │    lalt     │  &sk lalt  │   &sk rctl   │             │               │ M │ N  │  E   │ I │ O │  '   │
+//    │   esc   │ A │    R     │  S   │  T   │ G │  < worksp >  │             │    lctl    │    lalt     │    lalt    │     rctl     │             │               │ M │ N  │  E   │ I │ O │  '   │
 //    ├─────────┼───┼──────────┼──────┼──────┼───┼──────────────┘             └────────────┼─────────────┼────────────┼──────────────┘             └───────────────┼───┼────┼──────┼───┼───┼──────┤
-//    │  lsft   │ Z │    X     │  C   │  D   │ V │                                         │    lgui     │  &sk rgui  │                                            │ K │ H  │  ,   │ . │ / │ rsft │
+//    │  lsft   │ Z │    X     │  C   │  D   │ V │                                         │    lgui     │    rgui    │                                            │ K │ H  │  ,   │ . │ / │ rsft │
 //    ├─────────┼───┼──────────┼──────┼──────┼───┘              ┌─────────────┬────────────┼─────────────┼────────────┼──────────────┬─────────────┐               └───┼────┼──────┼───┼───┼──────┤
 //    │ sl Apps │ \ │ caps duo │ left │ rght │                  │ bspc/Arrows │ del/Keypad │ td Hyprland │ mo L_MEDIA │ enter/Editor │ space/Mouse │                   │ up │ down │ [ │ ] │ lang │
 //    └─────────┴───┴──────────┴──────┴──────┘                  └─────────────┴────────────┴─────────────┴────────────┴──────────────┴─────────────┘                   └────┴──────┴───┴───┴──────┘
@@ -410,20 +410,20 @@
       bindings = <
   &trans    &trans   &trans   &trans   &trans   &trans   &ht_dfn_mfst LG(LS(N3)) LG(LS(N4))                                                                             &trans          &trans   &trans   &trans   &trans   &trans   &trans
   &trans    &trans   &trans   &trans   &trans   &trans   &ht_tog_sl L_FTOOLS_MAC L_FTOOLS_MAC                                                                           &td_l_def       &trans   &trans   &trans   &trans   &trans   &trans
-  &kp ESC   &trans   &trans   &trans   &trans   &trans   &ht_dfn_mfst LG(LS(LC(W))) LG(LC(LA(W)))            &sk LGUI   &trans          &trans      &sk RGUI            &kp LC(SPACE)   &trans   &trans   &trans   &trans   &trans   &trans
-  &trans    &trans   &trans   &trans   &trans   &trans                                                                  &sk LCTRL       &sk RCTRL                                       &trans   &trans   &trans   &trans   &trans   &trans
+  &kp ESC   &trans   &trans   &trans   &trans   &trans   &ht_dfn_mfst LG(LS(LC(W))) LG(LC(LA(W)))            &kp LGUI   &trans          &trans      &kp RGUI            &kp LC(SPACE)   &trans   &trans   &trans   &trans   &trans   &trans
+  &trans    &trans   &trans   &trans   &trans   &trans                                                                  &kp LCTRL       &kp RCTRL                                       &trans   &trans   &trans   &trans   &trans   &trans
   &trans    &trans   &trans   &trans   &trans                                                       &trans   &trans     &td_aerospace   &trans      &trans     &trans                            &trans   &trans   &trans   &trans   &kp LG(SPACE)
-//    ┌─────┬───┬───┬───┬───┬───┬──────────────────┐                                                       ┌────────────┬───┬───┬───┬───┬───┬──────┐
-//    │  &  │ & │ & │ & │ & │ & │    screenshot    │                                                       │     &      │ & │ & │ & │ & │ & │  &   │
-//    ├─────┼───┼───┼───┼───┼───┼──────────────────┤                                                       ├────────────┼───┼───┼───┼───┼───┼──────┤
-//    │  &  │ & │ & │ & │ & │ & │ tog sl Tools mac │                                                       │ to Default │ & │ & │ & │ & │ & │  &   │
-//    ├─────┼───┼───┼───┼───┼───┼──────────────────┤   ┌──────────┬──────────────┬──────────┬──────────┐   ├────────────┼───┼───┼───┼───┼───┼──────┤
-//    │ esc │ & │ & │ & │ & │ & │    < worksp >    │   │ &sk lgui │      &       │    &     │ &sk rgui │   │   search   │ & │ & │ & │ & │ & │  &   │
-//    ├─────┼───┼───┼───┼───┼───┼──────────────────┘   └──────────┼──────────────┼──────────┼──────────┘   └────────────┼───┼───┼───┼───┼───┼──────┤
-//    │  &  │ & │ & │ & │ & │ & │                                 │   &sk lctl   │ &sk rctl │                           │ & │ & │ & │ & │ & │  &   │
-//    ├─────┼───┼───┼───┼───┼───┘                  ┌───┬──────────┼──────────────┼──────────┼──────────┬───┐            └───┼───┼───┼───┼───┼──────┤
-//    │  &  │ & │ & │ & │ & │                      │ & │    &     │ td Aerospace │    &     │    &     │ & │                │ & │ & │ & │ & │ lang │
-//    └─────┴───┴───┴───┴───┘                      └───┴──────────┴──────────────┴──────────┴──────────┴───┘                └───┴───┴───┴───┴──────┘
+//    ┌─────┬───┬───┬───┬───┬───┬──────────────────┐                                           ┌────────────┬───┬───┬───┬───┬───┬──────┐
+//    │  &  │ & │ & │ & │ & │ & │    screenshot    │                                           │     &      │ & │ & │ & │ & │ & │  &   │
+//    ├─────┼───┼───┼───┼───┼───┼──────────────────┤                                           ├────────────┼───┼───┼───┼───┼───┼──────┤
+//    │  &  │ & │ & │ & │ & │ & │ tog sl Tools mac │                                           │ to Default │ & │ & │ & │ & │ & │  &   │
+//    ├─────┼───┼───┼───┼───┼───┼──────────────────┤   ┌──────┬──────────────┬──────┬──────┐   ├────────────┼───┼───┼───┼───┼───┼──────┤
+//    │ esc │ & │ & │ & │ & │ & │    < worksp >    │   │ lgui │      &       │  &   │ rgui │   │   search   │ & │ & │ & │ & │ & │  &   │
+//    ├─────┼───┼───┼───┼───┼───┼──────────────────┘   └──────┼──────────────┼──────┼──────┘   └────────────┼───┼───┼───┼───┼───┼──────┤
+//    │  &  │ & │ & │ & │ & │ & │                             │     lctl     │ rctl │                       │ & │ & │ & │ & │ & │  &   │
+//    ├─────┼───┼───┼───┼───┼───┘                  ┌───┬──────┼──────────────┼──────┼──────┬───┐            └───┼───┼───┼───┼───┼──────┤
+//    │  &  │ & │ & │ & │ & │                      │ & │  &   │ td Aerospace │  &   │  &   │ & │                │ & │ & │ & │ & │ lang │
+//    └─────┴───┴───┴───┴───┘                      └───┴──────┴──────────────┴──────┴──────┴───┘                └───┴───┴───┴───┴──────┘
       >;
     };
     media { 
@@ -577,22 +577,22 @@
     hyprland { 
       display-name = "Hyprland";
       bindings = <
-  &none                              &kp LG(N1)               &kp LG(N2)               &kp LG(N3)      &kp LG(N4)          &kp LG(N5)                       &kp LG(N6)                                                                                                             &none                              &none           &kp LG(N7)      &kp LG(N8)      &kp LG(N9)      &kp LG(N0)   &none
-  &none                              &none                    &sk LS(LALT)             &kp LG(UP)      &kt LS(LCTRL)       &kp LG(LA(U))                    &ht_dfn_mfst LG(LS(A)) LG(A)                                                                                           &ht_dfn_mfst LG(LS(Y)) LG(LC(Y))   &kp LG(EQUAL)   &kp LG(KP_N7)   &kp LG(KP_N8)   &kp LG(KP_N9)   &none        &none
-  &ht_dfn_mfst LG(J) LG(LC(J))       &none                    &kp LG(LEFT)             &kp LG(DOWN)    &kp LG(RIGHT)       &ht_mo_tog L_HYPR_GR L_HYPR_GR   &kp LG(LS(K))                                    &trans   &trans   &trans          &trans                              &ht_dfn_mfst LG(LA(Y)) LG(Y)       &kp LG(RBKT)    &kp LG(KP_N4)   &kp LG(KP_N5)   &kp LG(KP_N6)   &none        &none
-  &ht_dfn_mfst LG(LA(J)) LG(LS(J))   &none                    &td_a4_h_res             &kp LG(LA(S))   &kp LG(LC(LA(H)))   &ht_dfn_mfst LG(LC(C)) LG(C)                                                               &none    &kp LG(LS(C))                                                                          &kp LG(LBKT)    &kp LG(KP_N1)   &kp LG(KP_N2)   &kp LG(KP_N3)   &none        &trans
-  &kp LG(LA(M))                      &kp LG(LS(LC(LA(N1))))   &kp LG(LS(LC(LA(N2))))   &none           &none                                                                               &tog L_HYPRLAND   &none    &none    &kp LG(LA(C))   &kp LG(LC(LA(C)))   &kp LG(KP_N0)                                                      &none           &none           &none           &none        &none
-//    ┌──────────┬───────┬───────────┬────────┬───────────────┬─────────────┬─────────────┐                                                        ┌─────────────┬─────────────┬──────┬──────┬──────┬─────┬─────┐
-//    │          │  M1   │    M2     │   M3   │      M4       │     M5      │     M6      │                                                        │             │             │  M7  │  M8  │  M9  │ M10 │     │
-//    ├──────────┼───────┼───────────┼────────┼───────────────┼─────────────┼─────────────┤                                                        ├─────────────┼─────────────┼──────┼──────┼──────┼─────┼─────┤
-//    │          │       │ upper M-n │   up   │ kt lsft(lctl) │   restore   │    order    │                                                        │ smart split │  sett_nvim  │ MKP7 │ MKP8 │ MKP9 │     │     │
-//    ├──────────┼───────┼───────────┼────────┼───────────────┼─────────────┼─────────────┤              ┌─────┬─────┬───────────┬─────────┐       ├─────────────┼─────────────┼──────┼──────┼──────┼─────┼─────┤
-//    │ dwindle  │       │   left    │  down  │     right     │ tog Hypr_gr │ move cursor │              │  &  │  &  │     &     │    &    │       │   swallow   │  dev_nvim   │ MKP4 │ MKP5 │ MKP6 │     │     │
-//    ├──────────┼───────┼───────────┼────────┼───────────────┼─────────────┼─────────────┘              └─────┼─────┼───────────┼─────────┘       └─────────────┼─────────────┼──────┼──────┼──────┼─────┼─────┤
-//    │ moveroot │       │  resize   │ center │  cls special  │     fit     │                                  │     │ col res + │                               │ trader_nvim │ MKP1 │ MKP2 │ MKP3 │     │  &  │
-//    ├──────────┼───────┼───────────┼────────┼───────────────┼─────────────┘             ┌──────────────┬─────┼─────┼───────────┼─────────┬───────┐             └─────────────┼──────┼──────┼──────┼─────┼─────┤
-//    │ swap mon │ mon 1 │   mon 2   │        │               │                           │ tog Hyprland │     │     │ col res - │ promote │ MKP10 │                           │      │      │      │     │     │
-//    └──────────┴───────┴───────────┴────────┴───────────────┘                           └──────────────┴─────┴─────┴───────────┴─────────┴───────┘                           └──────┴──────┴──────┴─────┴─────┘
+  &none                          &kp LG(N1)                         &kp LG(N2)               &kp LG(N3)               &kp LG(N4)               &kp LG(N5)                       &kp LG(N6)                                                                                                             &none                              &none           &kp LG(N7)      &kp LG(N8)      &kp LG(N9)      &kp LG(N0)   &none
+  &none                          &none                              &sk LS(LALT)             &kp LG(UP)               &kt LS(LCTRL)            &kp LG(LA(U))                    &ht_dfn_mfst LG(LS(A)) LG(A)                                                                                           &ht_dfn_mfst LG(LS(Y)) LG(LC(Y))   &kp LG(EQUAL)   &kp LG(KP_N7)   &kp LG(KP_N8)   &kp LG(KP_N9)   &none        &none
+  &ht_dfn_mfst LG(J) LG(LC(J))   &none                              &kp LG(LEFT)             &kp LG(DOWN)             &kp LG(RIGHT)            &ht_mo_tog L_HYPR_GR L_HYPR_GR   &kp LG(LS(K))                                    &trans   &trans   &trans          &trans                              &ht_dfn_mfst LG(LA(Y)) LG(Y)       &kp LG(RBKT)    &kp LG(KP_N4)   &kp LG(KP_N5)   &kp LG(KP_N6)   &none        &none
+  &trans                         &ht_dfn_mfst LG(LA(J)) LG(LS(J))   &td_a4_h_res             &kp LG(LA(S))            &kp LG(LC(LA(H)))        &ht_dfn_mfst LG(LC(C)) LG(C)                                                               &none    &kp LG(LS(C))                                                                          &kp LG(LBKT)    &kp LG(KP_N1)   &kp LG(KP_N2)   &kp LG(KP_N3)   &none        &trans
+  &kp LG(LA(M))                  &kp LG(LS(LC(LA(N1))))             &kp LG(LS(LC(LA(N2))))   &kp LG(LS(LC(LA(N3))))   &kp LG(LS(LC(LA(N4))))                                                                   &tog L_HYPRLAND   &none    &none    &kp LG(LA(C))   &kp LG(LC(LA(C)))   &kp LG(KP_N0)                                                      &none           &none           &none           &none        &none
+//    ┌──────────┬──────────┬───────────┬────────┬───────────────┬─────────────┬─────────────┐                                                        ┌─────────────┬─────────────┬──────┬──────┬──────┬─────┬─────┐
+//    │          │    M1    │    M2     │   M3   │      M4       │     M5      │     M6      │                                                        │             │             │  M7  │  M8  │  M9  │ M10 │     │
+//    ├──────────┼──────────┼───────────┼────────┼───────────────┼─────────────┼─────────────┤                                                        ├─────────────┼─────────────┼──────┼──────┼──────┼─────┼─────┤
+//    │          │          │ upper M-n │   up   │ kt lsft(lctl) │   restore   │    order    │                                                        │ smart split │  sett_nvim  │ MKP7 │ MKP8 │ MKP9 │     │     │
+//    ├──────────┼──────────┼───────────┼────────┼───────────────┼─────────────┼─────────────┤              ┌─────┬─────┬───────────┬─────────┐       ├─────────────┼─────────────┼──────┼──────┼──────┼─────┼─────┤
+//    │ dwindle  │          │   left    │  down  │     right     │ tog Hypr_gr │ move cursor │              │  &  │  &  │     &     │    &    │       │   swallow   │  dev_nvim   │ MKP4 │ MKP5 │ MKP6 │     │     │
+//    ├──────────┼──────────┼───────────┼────────┼───────────────┼─────────────┼─────────────┘              └─────┼─────┼───────────┼─────────┘       └─────────────┼─────────────┼──────┼──────┼──────┼─────┼─────┤
+//    │    &     │ moveroot │  resize   │ center │  cls special  │     fit     │                                  │     │ col res + │                               │ trader_nvim │ MKP1 │ MKP2 │ MKP3 │     │  &  │
+//    ├──────────┼──────────┼───────────┼────────┼───────────────┼─────────────┘             ┌──────────────┬─────┼─────┼───────────┼─────────┬───────┐             └─────────────┼──────┼──────┼──────┼─────┼─────┤
+//    │ swap mon │  mon 1   │   mon 2   │ mon 3  │     mon 4     │                           │ tog Hyprland │     │     │ col res - │ promote │ MKP10 │                           │      │      │      │     │     │
+//    └──────────┴──────────┴───────────┴────────┴───────────────┘                           └──────────────┴─────┴─────┴───────────┴─────────┴───────┘                           └──────┴──────┴──────┴─────┴─────┘
       >;
     };
     hypr_gr { 

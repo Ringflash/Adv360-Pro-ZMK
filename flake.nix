@@ -42,7 +42,7 @@
           board = "adv360_%PART%";
           enableZmkStudio = false;
 
-          zephyrDepsHash = "sha256-0tNjgMiepoGr/eGPvxSyRaKTekoZ8KqAAoLG3HAPKq8=";
+          zephyrDepsHash = "sha256-tj8A83bnnFUh09+MfJ7SddDREja5xxVO/CIE+QXDoBw=";
 
           meta = {
             description = "ZMK firmware";
